@@ -1,0 +1,169 @@
+{
+  "history_window": [
+    {
+      "setting": "180 days",
+      "window_days": 180,
+      "mae": 52.54763266387538,
+      "rmse": 83.29733321355025,
+      "bias": -1.235333342550227,
+      "runtime_sec": 10.26
+    },
+    {
+      "setting": "365 days",
+      "window_days": 365,
+      "mae": 48.95029394817304,
+      "rmse": 77.55785331279434,
+      "bias": 0.9580740505993373,
+      "runtime_sec": 14.56
+    },
+    {
+      "setting": "All history (~675 days)",
+      "window_days": null,
+      "mae": 48.55586746177918,
+      "rmse": 75.58529089784295,
+      "bias": -0.35831224125949623,
+      "runtime_sec": 21.03
+    }
+  ],
+  "feature_set": [
+    {
+      "setting": "calendar_weather",
+      "n_features": 22,
+      "mae": 41.79059393189013,
+      "rmse": 65.9454763804582,
+      "bias": -5.900794689808863,
+      "runtime_sec": 15.12
+    },
+    {
+      "setting": "basic_lags",
+      "n_features": 29,
+      "mae": 45.51603300440454,
+      "rmse": 69.85887917417347,
+      "bias": -2.008285758663141,
+      "runtime_sec": 18.96
+    },
+    {
+      "setting": "full_features",
+      "n_features": 35,
+      "mae": 48.55586746177918,
+      "rmse": 75.58529089784295,
+      "bias": -0.35831224125949623,
+      "runtime_sec": 20.47
+    }
+  ],
+  "tree_depth_regularization": [
+    {
+      "setting": "Shallow (depth=4, leaves=15, min_child=40)",
+      "max_depth": 4,
+      "num_leaves": 15,
+      "min_child_samples": 40,
+      "learning_rate": 0.05,
+      "n_estimators": 300,
+      "mae": 45.77065432645051,
+      "rmse": 70.46856651007379,
+      "bias": -4.664381757433826,
+      "runtime_sec": 9.04
+    },
+    {
+      "setting": "Balanced (depth=6, leaves=31, min_child=25)",
+      "max_depth": 6,
+      "num_leaves": 31,
+      "min_child_samples": 25,
+      "learning_rate": 0.05,
+      "n_estimators": 350,
+      "mae": 41.79059393189013,
+      "rmse": 65.9454763804582,
+      "bias": -5.900794689808863,
+      "runtime_sec": 15.5
+    },
+    {
+      "setting": "Deep (depth=8, leaves=63, min_child=15)",
+      "max_depth": 8,
+      "num_leaves": 63,
+      "min_child_samples": 15,
+      "learning_rate": 0.04,
+      "n_estimators": 400,
+      "mae": 42.12200926535897,
+      "rmse": 67.02780648515368,
+      "bias": -6.704299932927018,
+      "runtime_sec": 26.58
+    }
+  ],
+  "baseline_and_linear_and_sarimax": [
+    {
+      "model": "Baseline",
+      "setting": "lag_24",
+      "mae": 72.97462686567164,
+      "rmse": 121.26723296523582,
+      "bias": -1.4761194029850746,
+      "runtime_sec": 0.082
+    },
+    {
+      "model": "Baseline",
+      "setting": "lag_168",
+      "mae": 83.02686567164179,
+      "rmse": 131.1827937388678,
+      "bias": -3.4417910447761195,
+      "runtime_sec": 0.082
+    },
+    {
+      "model": "Baseline",
+      "setting": "same_hour_4wk_mean",
+      "mae": 62.5339552238806,
+      "rmse": 105.26021638294819,
+      "bias": 26.34216417910448,
+      "runtime_sec": 0.085
+    },
+    {
+      "model": "Ridge",
+      "setting": "alpha=1.0",
+      "mae": 56.1727453720216,
+      "rmse": 82.50198100197272,
+      "bias": 11.828333815597839,
+      "runtime_sec": 4.56
+    },
+    {
+      "model": "Ridge",
+      "setting": "alpha=10.0",
+      "mae": 56.54428066870733,
+      "rmse": 82.62267505581072,
+      "bias": 11.633104590335645,
+      "runtime_sec": 4.5
+    },
+    {
+      "model": "Ridge",
+      "setting": "alpha=100.0",
+      "mae": 61.553239506762324,
+      "rmse": 85.97554133921915,
+      "bias": 11.038087101525631,
+      "runtime_sec": 4.46
+    },
+    {
+      "model": "SARIMAX",
+      "setting": "window=45d, (1,0,1)(1,0,0,24)",
+      "window_days": 45,
+      "mae": 65.49931747146734,
+      "rmse": 96.13862907471093,
+      "bias": 1.522790574877897,
+      "runtime_sec": 32.41
+    },
+    {
+      "model": "SARIMAX",
+      "setting": "window=60d, (1,0,1)(1,0,0,24)",
+      "window_days": 60,
+      "mae": 66.39162079892779,
+      "rmse": 97.56303006420224,
+      "bias": 0.4927316064013792,
+      "runtime_sec": 42.44
+    },
+    {
+      "model": "SARIMAX",
+      "setting": "window=90d, (1,0,1)(1,0,0,24)",
+      "window_days": 90,
+      "mae": 65.74704321478522,
+      "rmse": 97.10794003038428,
+      "bias": -1.5722894949305417,
+      "runtime_sec": 59.76
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "selected_model": "lightgbm",
+  "best_config": {
+    "window_days": null,
+    "feature_set": "calendar_weather",
+    "max_depth": 6,
+    "num_leaves": 31,
+    "min_child_samples": 25,
+    "learning_rate": 0.05,
+    "n_estimators": 350,
+    "ridge_alpha": 1.0,
+    "sarimax_window_days": 45
+  },
+  "comparison": [
+    {
+      "model_key": "baseline",
+      "model_name": "Same Hour Last Week (Baseline)",
+      "category": "Simple Baseline",
+      "mae": 62.876119402985076,
+      "rmse": 110.18349010871508,
+      "bias": 35.440298507462686,
+      "runtime_sec": 0.101,
+      "key_tuning": "Compared t-24h, t-168h, and 4-wk mean; t-168h preserves day-of-week shape."
+    },
+    {
+      "model_key": "ridge",
+      "model_name": "Ridge Regression (Calendar + Lags + Forecast Weather)",
+      "category": "Linear Feature Model",
+      "mae": 58.22727184268186,
+      "rmse": 86.49745953550546,
+      "bias": 31.25100303591991,
+      "runtime_sec": 4.4,
+      "key_tuning": "alpha=1.0, hour x workingday interaction."
+    },
+    {
+      "model_key": "sarimax",
+      "model_name": "SARIMAX (1,0,1)(1,0,0,24) + Exogenous",
+      "category": "Classical Time-Series",
+      "mae": 58.53150007568642,
+      "rmse": 85.26958624957135,
+      "bias": 19.366797874474155,
+      "runtime_sec": 31.85,
+      "key_tuning": "Sliding 45-day window + 24h harmonics & forecast weather."
+    },
+    {
+      "model_key": "lightgbm",
+      "model_name": "LightGBM Regressor (Selected)",
+      "category": "Feature-Based Gradient Boosting",
+      "mae": 32.429173073611636,
+      "rmse": 52.684554587317656,
+      "bias": 5.255007832256349,
+      "runtime_sec": 14.9,
+      "key_tuning": "Window=All, features=calendar_weather, depth=6, leaves=31."
+    }
+  ],
+  "weather_oracle_sensitivity": {
+    "realistic_forecast_weather": {
+      "mae": 32.429173073611636,
+      "rmse": 52.684554587317656,
+      "bias": 5.255007832256349
+    },
+    "oracle_observed_weather_diagnostic": {
+      "mae": 32.529928792326324,
+      "rmse": 51.31768257415158,
+      "bias": 7.210590261857883
+    }
+  }
+}

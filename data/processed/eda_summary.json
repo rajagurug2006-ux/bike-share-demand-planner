@@ -1,0 +1,873 @@
+{
+  "audit": {
+    "raw_rows": 17379,
+    "raw_cols": 17,
+    "total_nulls_in_raw": 0,
+    "duplicate_timestamp_rows": 0,
+    "continuous_grid_rows": 17544,
+    "missing_clock_hours_filled": 165,
+    "date_start": "2011-01-01",
+    "date_end": "2012-12-31",
+    "target_stats": {
+      "min": 1.0,
+      "q25": 40.0,
+      "median": 142.0,
+      "mean": 189.46,
+      "q75": 281.0,
+      "max": 977.0,
+      "std": 181.39,
+      "iqr_upper_fence": 642.5,
+      "high_demand_outlier_hours": 505
+    },
+    "splits": {
+      "train_end": "2012-11-05",
+      "val_range": "2012-11-06 to 2012-12-03",
+      "test_range": "2012-12-04 to 2012-12-31",
+      "train_grid_hours": 16200,
+      "val_grid_hours": 672,
+      "test_grid_hours": 672
+    },
+    "dropped_leakage_columns": [
+      "casual",
+      "registered"
+    ]
+  },
+  "eda": {
+    "pretest_observed_rows": 16709,
+    "hourly_profile": [
+      {
+        "hr": 0,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 59.7,
+        "median_cnt": 47.5,
+        "count": 20
+      },
+      {
+        "hr": 1,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 40.2,
+        "median_cnt": 29.0,
+        "count": 20
+      },
+      {
+        "hr": 2,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 26.4,
+        "median_cnt": 18.5,
+        "count": 20
+      },
+      {
+        "hr": 3,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 11.61111111111111,
+        "median_cnt": 8.0,
+        "count": 18
+      },
+      {
+        "hr": 4,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 6.105263157894737,
+        "median_cnt": 6.0,
+        "count": 19
+      },
+      {
+        "hr": 5,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 11.0,
+        "median_cnt": 7.5,
+        "count": 20
+      },
+      {
+        "hr": 6,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 29.35,
+        "median_cnt": 16.0,
+        "count": 20
+      },
+      {
+        "hr": 7,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 85.95,
+        "median_cnt": 43.5,
+        "count": 20
+      },
+      {
+        "hr": 8,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 178.5,
+        "median_cnt": 110.5,
+        "count": 20
+      },
+      {
+        "hr": 9,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 178.35,
+        "median_cnt": 165.0,
+        "count": 20
+      },
+      {
+        "hr": 10,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 212.05,
+        "median_cnt": 221.5,
+        "count": 20
+      },
+      {
+        "hr": 11,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 256.65,
+        "median_cnt": 241.5,
+        "count": 20
+      },
+      {
+        "hr": 12,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 295.8,
+        "median_cnt": 276.0,
+        "count": 20
+      },
+      {
+        "hr": 13,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 307.4,
+        "median_cnt": 290.5,
+        "count": 20
+      },
+      {
+        "hr": 14,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 294.3,
+        "median_cnt": 275.5,
+        "count": 20
+      },
+      {
+        "hr": 15,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 273.05,
+        "median_cnt": 264.0,
+        "count": 20
+      },
+      {
+        "hr": 16,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 281.6,
+        "median_cnt": 282.0,
+        "count": 20
+      },
+      {
+        "hr": 17,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 305.3,
+        "median_cnt": 307.0,
+        "count": 20
+      },
+      {
+        "hr": 18,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 280.05,
+        "median_cnt": 245.5,
+        "count": 20
+      },
+      {
+        "hr": 19,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 231.05,
+        "median_cnt": 204.0,
+        "count": 20
+      },
+      {
+        "hr": 20,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 184.85,
+        "median_cnt": 122.0,
+        "count": 20
+      },
+      {
+        "hr": 21,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 150.65,
+        "median_cnt": 100.0,
+        "count": 20
+      },
+      {
+        "hr": 22,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 113.35,
+        "median_cnt": 85.5,
+        "count": 20
+      },
+      {
+        "hr": 23,
+        "day_schedule": "Public Holiday",
+        "mean_cnt": 59.3,
+        "median_cnt": 55.5,
+        "count": 20
+      },
+      {
+        "hr": 0,
+        "day_schedule": "Weekend",
+        "mean_cnt": 95.1592039800995,
+        "median_cnt": 96.0,
+        "count": 201
+      },
+      {
+        "hr": 1,
+        "day_schedule": "Weekend",
+        "mean_cnt": 72.92039800995025,
+        "median_cnt": 73.0,
+        "count": 201
+      },
+      {
+        "hr": 2,
+        "day_schedule": "Weekend",
+        "mean_cnt": 56.30653266331658,
+        "median_cnt": 57.0,
+        "count": 199
+      },
+      {
+        "hr": 3,
+        "day_schedule": "Weekend",
+        "mean_cnt": 27.199004975124378,
+        "median_cnt": 26.0,
+        "count": 201
+      },
+      {
+        "hr": 4,
+        "day_schedule": "Weekend",
+        "mean_cnt": 8.537688442211055,
+        "median_cnt": 8.0,
+        "count": 199
+      },
+      {
+        "hr": 5,
+        "day_schedule": "Weekend",
+        "mean_cnt": 8.621761658031089,
+        "median_cnt": 7.0,
+        "count": 193
+      },
+      {
+        "hr": 6,
+        "day_schedule": "Weekend",
+        "mean_cnt": 18.09,
+        "median_cnt": 16.0,
+        "count": 200
+      },
+      {
+        "hr": 7,
+        "day_schedule": "Weekend",
+        "mean_cnt": 40.07425742574257,
+        "median_cnt": 38.5,
+        "count": 202
+      },
+      {
+        "hr": 8,
+        "day_schedule": "Weekend",
+        "mean_cnt": 100.41584158415841,
+        "median_cnt": 95.0,
+        "count": 202
+      },
+      {
+        "hr": 9,
+        "day_schedule": "Weekend",
+        "mean_cnt": 174.03960396039605,
+        "median_cnt": 176.0,
+        "count": 202
+      },
+      {
+        "hr": 10,
+        "day_schedule": "Weekend",
+        "mean_cnt": 264.51485148514854,
+        "median_cnt": 264.0,
+        "count": 202
+      },
+      {
+        "hr": 11,
+        "day_schedule": "Weekend",
+        "mean_cnt": 325.66831683168317,
+        "median_cnt": 322.5,
+        "count": 202
+      },
+      {
+        "hr": 12,
+        "day_schedule": "Weekend",
+        "mean_cnt": 378.0742574257426,
+        "median_cnt": 374.0,
+        "count": 202
+      },
+      {
+        "hr": 13,
+        "day_schedule": "Weekend",
+        "mean_cnt": 384.11386138613864,
+        "median_cnt": 370.5,
+        "count": 202
+      },
+      {
+        "hr": 14,
+        "day_schedule": "Weekend",
+        "mean_cnt": 376.8168316831683,
+        "median_cnt": 372.0,
+        "count": 202
+      },
+      {
+        "hr": 15,
+        "day_schedule": "Weekend",
+        "mean_cnt": 372.3267326732673,
+        "median_cnt": 371.5,
+        "count": 202
+      },
+      {
+        "hr": 16,
+        "day_schedule": "Weekend",
+        "mean_cnt": 364.2178217821782,
+        "median_cnt": 361.0,
+        "count": 202
+      },
+      {
+        "hr": 17,
+        "day_schedule": "Weekend",
+        "mean_cnt": 331.6287128712871,
+        "median_cnt": 332.5,
+        "count": 202
+      },
+      {
+        "hr": 18,
+        "day_schedule": "Weekend",
+        "mean_cnt": 287.1044776119403,
+        "median_cnt": 289.0,
+        "count": 201
+      },
+      {
+        "hr": 19,
+        "day_schedule": "Weekend",
+        "mean_cnt": 236.70149253731344,
+        "median_cnt": 239.0,
+        "count": 201
+      },
+      {
+        "hr": 20,
+        "day_schedule": "Weekend",
+        "mean_cnt": 177.0597014925373,
+        "median_cnt": 180.0,
+        "count": 201
+      },
+      {
+        "hr": 21,
+        "day_schedule": "Weekend",
+        "mean_cnt": 143.43283582089552,
+        "median_cnt": 140.0,
+        "count": 201
+      },
+      {
+        "hr": 22,
+        "day_schedule": "Weekend",
+        "mean_cnt": 118.09950248756219,
+        "median_cnt": 113.0,
+        "count": 201
+      },
+      {
+        "hr": 23,
+        "day_schedule": "Weekend",
+        "mean_cnt": 89.7363184079602,
+        "median_cnt": 80.0,
+        "count": 201
+      },
+      {
+        "hr": 0,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 37.041928721174,
+        "median_cnt": 33.0,
+        "count": 477
+      },
+      {
+        "hr": 1,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 16.610526315789475,
+        "median_cnt": 14.0,
+        "count": 475
+      },
+      {
+        "hr": 2,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 8.782051282051283,
+        "median_cnt": 7.0,
+        "count": 468
+      },
+      {
+        "hr": 3,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 4.977827050997782,
+        "median_cnt": 4.0,
+        "count": 451
+      },
+      {
+        "hr": 4,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 5.376106194690266,
+        "median_cnt": 5.0,
+        "count": 452
+      },
+      {
+        "hr": 5,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 24.817226890756302,
+        "median_cnt": 24.5,
+        "count": 476
+      },
+      {
+        "hr": 6,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 102.79664570230608,
+        "median_cnt": 104.0,
+        "count": 477
+      },
+      {
+        "hr": 7,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 291.3333333333333,
+        "median_cnt": 292.0,
+        "count": 477
+      },
+      {
+        "hr": 8,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 475.80922431865827,
+        "median_cnt": 457.0,
+        "count": 477
+      },
+      {
+        "hr": 9,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 240.71907756813417,
+        "median_cnt": 227.0,
+        "count": 477
+      },
+      {
+        "hr": 10,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 135.19496855345912,
+        "median_cnt": 132.0,
+        "count": 477
+      },
+      {
+        "hr": 11,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 157.81970649895177,
+        "median_cnt": 154.0,
+        "count": 477
+      },
+      {
+        "hr": 12,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 200.17991631799163,
+        "median_cnt": 199.0,
+        "count": 478
+      },
+      {
+        "hr": 13,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 197.8643006263048,
+        "median_cnt": 194.0,
+        "count": 479
+      },
+      {
+        "hr": 14,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 182.78079331941544,
+        "median_cnt": 178.0,
+        "count": 479
+      },
+      {
+        "hr": 15,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 200.14613778705638,
+        "median_cnt": 189.0,
+        "count": 479
+      },
+      {
+        "hr": 16,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 292.9770833333333,
+        "median_cnt": 290.5,
+        "count": 480
+      },
+      {
+        "hr": 17,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 528.0020833333333,
+        "median_cnt": 539.0,
+        "count": 480
+      },
+      {
+        "hr": 18,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 495.4676409185804,
+        "median_cnt": 505.0,
+        "count": 479
+      },
+      {
+        "hr": 19,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 351.2713987473904,
+        "median_cnt": 355.0,
+        "count": 479
+      },
+      {
+        "hr": 20,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 252.19832985386222,
+        "median_cnt": 251.0,
+        "count": 479
+      },
+      {
+        "hr": 21,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 188.00208768267223,
+        "median_cnt": 190.0,
+        "count": 479
+      },
+      {
+        "hr": 22,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 140.09394572025053,
+        "median_cnt": 141.0,
+        "count": 479
+      },
+      {
+        "hr": 23,
+        "day_schedule": "Workday (Mon-Fri)",
+        "mean_cnt": 89.53444676409185,
+        "median_cnt": 82.0,
+        "count": 479
+      }
+    ],
+    "monthly_trend": [
+      {
+        "year_label": "2011",
+        "mnth": 1,
+        "mean_cnt": 55.50726744186046,
+        "total_cnt": 38189
+      },
+      {
+        "year_label": "2011",
+        "mnth": 2,
+        "mean_cnt": 74.29121725731895,
+        "total_cnt": 48215
+      },
+      {
+        "year_label": "2011",
+        "mnth": 3,
+        "mean_cnt": 87.73287671232876,
+        "total_cnt": 64045
+      },
+      {
+        "year_label": "2011",
+        "mnth": 4,
+        "mean_cnt": 131.9471488178025,
+        "total_cnt": 94870
+      },
+      {
+        "year_label": "2011",
+        "mnth": 5,
+        "mean_cnt": 182.55510752688173,
+        "total_cnt": 135821
+      },
+      {
+        "year_label": "2011",
+        "mnth": 6,
+        "mean_cnt": 199.32222222222222,
+        "total_cnt": 143512
+      },
+      {
+        "year_label": "2011",
+        "mnth": 7,
+        "mean_cnt": 189.9744623655914,
+        "total_cnt": 141341
+      },
+      {
+        "year_label": "2011",
+        "mnth": 8,
+        "mean_cnt": 186.99179206566347,
+        "total_cnt": 136691
+      },
+      {
+        "year_label": "2011",
+        "mnth": 9,
+        "mean_cnt": 177.70990237099025,
+        "total_cnt": 127418
+      },
+      {
+        "year_label": "2011",
+        "mnth": 10,
+        "mean_cnt": 166.2328398384926,
+        "total_cnt": 123511
+      },
+      {
+        "year_label": "2011",
+        "mnth": 11,
+        "mean_cnt": 142.09596662030597,
+        "total_cnt": 102167
+      },
+      {
+        "year_label": "2011",
+        "mnth": 12,
+        "mean_cnt": 117.84480431848853,
+        "total_cnt": 87323
+      },
+      {
+        "year_label": "2012",
+        "mnth": 1,
+        "mean_cnt": 130.5587044534413,
+        "total_cnt": 96744
+      },
+      {
+        "year_label": "2012",
+        "mnth": 2,
+        "mean_cnt": 149.04190751445086,
+        "total_cnt": 103137
+      },
+      {
+        "year_label": "2012",
+        "mnth": 3,
+        "mean_cnt": 221.90444145356662,
+        "total_cnt": 164875
+      },
+      {
+        "year_label": "2012",
+        "mnth": 4,
+        "mean_cnt": 242.6518105849582,
+        "total_cnt": 174224
+      },
+      {
+        "year_label": "2012",
+        "mnth": 5,
+        "mean_cnt": 263.25940860215053,
+        "total_cnt": 195865
+      },
+      {
+        "year_label": "2012",
+        "mnth": 6,
+        "mean_cnt": 281.7083333333333,
+        "total_cnt": 202830
+      },
+      {
+        "year_label": "2012",
+        "mnth": 7,
+        "mean_cnt": 273.6653225806452,
+        "total_cnt": 203607
+      },
+      {
+        "year_label": "2012",
+        "mnth": 8,
+        "mean_cnt": 288.31048387096774,
+        "total_cnt": 214503
+      },
+      {
+        "year_label": "2012",
+        "mnth": 9,
+        "mean_cnt": 303.5736111111111,
+        "total_cnt": 218573
+      },
+      {
+        "year_label": "2012",
+        "mnth": 10,
+        "mean_cnt": 280.84887005649716,
+        "total_cnt": 198841
+      },
+      {
+        "year_label": "2012",
+        "mnth": 11,
+        "mean_cnt": 212.62395543175487,
+        "total_cnt": 152664
+      },
+      {
+        "year_label": "2012",
+        "mnth": 12,
+        "mean_cnt": 223.25,
+        "total_cnt": 16074
+      }
+    ],
+    "weather_impact": [
+      {
+        "weathersit": 1,
+        "weather_label": "Clear / Partly Cloudy",
+        "mean_cnt": 205.54204177169606,
+        "median_cnt": 161.0,
+        "hours": 11108
+      },
+      {
+        "weathersit": 2,
+        "weather_label": "Mist / Cloudy",
+        "mean_cnt": 176.15324858757063,
+        "median_cnt": 134.0,
+        "hours": 4248
+      },
+      {
+        "weathersit": 3,
+        "weather_label": "Light Rain or Snow",
+        "mean_cnt": 113.59777777777778,
+        "median_cnt": 65.0,
+        "hours": 1350
+      },
+      {
+        "weathersit": 4,
+        "weather_label": "Heavy Rain / Snow / Fog",
+        "mean_cnt": 74.33333333333333,
+        "median_cnt": 36.0,
+        "hours": 3
+      }
+    ],
+    "temp_curve": [
+      {
+        "temp_bin_c": 0.0,
+        "mean_cnt": 36.878787878787875,
+        "hours": 66
+      },
+      {
+        "temp_bin_c": 4.0,
+        "mean_cnt": 60.16850393700788,
+        "hours": 635
+      },
+      {
+        "temp_bin_c": 8.0,
+        "mean_cnt": 82.97458973001588,
+        "hours": 1889
+      },
+      {
+        "temp_bin_c": 12.0,
+        "mean_cnt": 131.44469273743016,
+        "hours": 2685
+      },
+      {
+        "temp_bin_c": 16.0,
+        "mean_cnt": 166.00457570715474,
+        "hours": 2404
+      },
+      {
+        "temp_bin_c": 20.0,
+        "mean_cnt": 205.63149543831813,
+        "hours": 2521
+      },
+      {
+        "temp_bin_c": 24.0,
+        "mean_cnt": 217.64773452456924,
+        "hours": 3134
+      },
+      {
+        "temp_bin_c": 28.0,
+        "mean_cnt": 295.140538231525,
+        "hours": 2341
+      },
+      {
+        "temp_bin_c": 32.0,
+        "mean_cnt": 337.69640644361834,
+        "hours": 807
+      },
+      {
+        "temp_bin_c": 36.0,
+        "mean_cnt": 314.99111111111114,
+        "hours": 225
+      }
+    ],
+    "correlations": {
+      "cnt": {
+        "cnt": 1.0,
+        "temp_c": 0.408,
+        "atemp_c": 0.404,
+        "hum_pct": -0.326,
+        "wind_kmh": 0.096,
+        "hr": 0.397,
+        "workingday": 0.025,
+        "holiday": -0.027,
+        "yr": 0.266
+      },
+      "temp_c": {
+        "cnt": 0.408,
+        "temp_c": 1.0,
+        "atemp_c": 0.987,
+        "hum_pct": -0.066,
+        "wind_kmh": -0.024,
+        "hr": 0.141,
+        "workingday": 0.056,
+        "holiday": -0.026,
+        "yr": 0.081
+      },
+      "atemp_c": {
+        "cnt": 0.404,
+        "temp_c": 0.987,
+        "atemp_c": 1.0,
+        "hum_pct": -0.049,
+        "wind_kmh": -0.061,
+        "hr": 0.137,
+        "workingday": 0.055,
+        "holiday": -0.03,
+        "yr": 0.079
+      },
+      "hum_pct": {
+        "cnt": -0.326,
+        "temp_c": -0.066,
+        "atemp_c": -0.049,
+        "hum_pct": 1.0,
+        "wind_kmh": -0.287,
+        "hr": -0.281,
+        "workingday": 0.02,
+        "holiday": -0.014,
+        "yr": -0.096
+      },
+      "wind_kmh": {
+        "cnt": 0.096,
+        "temp_c": -0.024,
+        "atemp_c": -0.061,
+        "hum_pct": -0.287,
+        "wind_kmh": 1.0,
+        "hr": 0.141,
+        "workingday": -0.015,
+        "holiday": 0.006,
+        "yr": -0.011
+      },
+      "hr": {
+        "cnt": 0.397,
+        "temp_c": 0.141,
+        "atemp_c": 0.137,
+        "hum_pct": -0.281,
+        "wind_kmh": 0.141,
+        "hr": 1.0,
+        "workingday": 0.002,
+        "holiday": 0.0,
+        "yr": -0.004
+      },
+      "workingday": {
+        "cnt": 0.025,
+        "temp_c": 0.056,
+        "atemp_c": 0.055,
+        "hum_pct": 0.02,
+        "wind_kmh": -0.015,
+        "hr": 0.002,
+        "workingday": 1.0,
+        "holiday": -0.252,
+        "yr": -0.002
+      },
+      "holiday": {
+        "cnt": -0.027,
+        "temp_c": -0.026,
+        "atemp_c": -0.03,
+        "hum_pct": -0.014,
+        "wind_kmh": 0.006,
+        "hr": 0.0,
+        "workingday": -0.252,
+        "holiday": 1.0,
+        "yr": 0.006
+      },
+      "yr": {
+        "cnt": 0.266,
+        "temp_c": 0.081,
+        "atemp_c": 0.079,
+        "hum_pct": -0.096,
+        "wind_kmh": -0.011,
+        "hr": -0.004,
+        "workingday": -0.002,
+        "holiday": 0.006,
+        "yr": 1.0
+      }
+    }
+  }
+}

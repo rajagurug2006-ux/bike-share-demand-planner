@@ -1,0 +1,18 @@
+{
+  "lightgbm": {
+    "normal_mae": 32.49,
+    "unusual_mae": 65.8
+  },
+  "ridge": {
+    "normal_mae": 46.65,
+    "unusual_mae": 80.77
+  },
+  "sarimax": {
+    "normal_mae": 56.0,
+    "unusual_mae": 90.03
+  },
+  "baseline": {
+    "normal_mae": 77.66,
+    "unusual_mae": 97.08
+  }
+}
